@@ -1,0 +1,211 @@
+company;figure;page;line in the report;2025;2024
+BIMAS;revenue;11;Hasılat;721.062.506;680.072.863
+BIMAS;cost_of_revenue;11;Satışların Maliyeti (-);(581.615.796);(561.200.201)
+BIMAS;gross_profit;11;BRÜT KAR;139.446.710;118.872.662
+BIMAS;marketing_expenses;11;Pazarlama Giderleri (-);(108.400.248);(98.180.078)
+BIMAS;admin_expenses;11;Genel Yönetim Giderleri (-);(14.198.680);(13.695.980)
+BIMAS;rnd_expenses;;;;
+BIMAS;operating_income;11;ESAS FAALİYET KARI;15.946.069;6.939.553
+BIMAS;finance_costs;11;Finansman Giderleri (-);(8.183.392);(6.810.353)
+BIMAS;monetary_gain;11;Parasal Kazanç/(Kayıp);18.203.467;28.301.550
+BIMAS;pretax_income;11;SÜRDÜRÜLEN FAALİYETLER VERGİ ÖNCESİ KARI;31.592.732;33.945.043
+BIMAS;income_tax;11;Dönem Vergi Gideri + Ertelenmiş Vergi Gideri;(9.254.471) + (3.603.005);(6.354.901) + (3.227.224)
+BIMAS;net_income;11;Dönem Karının Dağılımı: Ana Ortaklık Payları;18.632.108;24.328.622
+BIMAS;eps;11;Sürdürülen Faaliyetler Pay Başına Kazanç (Tam TL);31,12;40,77
+BIMAS;cash;9;Nakit ve Nakit Benzerleri;3.460.632;3.684.758
+BIMAS;short_term_investments;9;Finansal Yatırımlar (Dönen Varlıklar);10.691.262;7.100.313
+BIMAS;inventory;9;Stoklar;54.447.493;48.542.639
+BIMAS;current_assets;9;Dönen Varlıklar;111.487.229;96.914.519
+BIMAS;total_assets;9;Toplam Varlıklar;338.093.384;308.708.004
+BIMAS;short_term_debt;10;Kısa Vadeli Borçlanmalar;13.043.946;10.662.931
+BIMAS;current_liabilities;10;Kısa Vadeli Yükümlülükler;108.356.980;97.741.409
+BIMAS;long_term_debt;10;Uzun Vadeli Borçlanmalar;39.682.422;37.735.800
+BIMAS;noncurrent_liabilities;10;Uzun Vadeli Yükümlülükler;62.641.837;55.808.533
+BIMAS;total_liabilities;;;;
+BIMAS;equity;10;Ana Ortaklığa Ait Özkaynaklar;165.584.579;153.981.881
+BIMAS;operating_cash_flow;13;A. İŞLETME FAALİYETLERİNDEN ELDE EDİLEN NAKİT AKIŞLARI;40.903.032;40.843.784
+BIMAS;capex;13;Maddi ve Maddi Olmayan Duran Varlıkların Alımından Kaynaklanan Nakit Çıkışları;(21.282.686);(24.152.377)
+BIMAS;depreciation_amortization;13;Amortisman ve İtfa Gideri ile İlgili Düzeltmeler;26.636.836;22.529.941
+BIMAS;dividends_paid;13;Ödenen Temettüler;(8.122.942);(9.395.454)
+BIMAS;lease_payments;13;Kira Sözleşmelerinden Kaynaklanan Borç Ödemelerine İlişkin Nakit Çıkışları;(11.322.367);(10.044.141)
+BIMAS;buybacks;13;İşletmenin Kendi Paylarını ... Almasıyla İlgili Nakit Girişleri/(Çıkışları);(550.483);(1.290.395)
+MGROS;revenue;107;Hasılat;412.756.429;384.534.078
+MGROS;cost_of_revenue;107;Satışların maliyeti (-);(312.409.547);(295.747.383)
+MGROS;gross_profit;107;Brüt kâr;100.346.882;88.786.695
+MGROS;marketing_expenses;107;Pazarlama giderleri (-);(81.519.659);(74.143.827)
+MGROS;admin_expenses;107;Genel yönetim giderleri (-);(7.577.297);(7.027.096)
+MGROS;rnd_expenses;;;;
+MGROS;operating_income;107;Esas faaliyet zararı;(8.252.604);(12.402.981)
+MGROS;finance_costs;107;Finansman giderleri (-);(12.068.915);(11.293.597)
+MGROS;monetary_gain;107;Net parasal pozisyon kazançları;21.102.605;24.663.798
+MGROS;pretax_income;107;Sürdürülen faaliyetler vergi öncesi kâr;9.310.371;10.395.541
+MGROS;income_tax;107;Sürdürülen faaliyetler vergi gideri;(2.516.838);(1.836.830)
+MGROS;net_income;107;Dönem kârı dağılımı: Ana ortaklık payları;6.467.130;8.298.216
+MGROS;eps;107;Sürdürülen faaliyetler pay başına kazanç (TL);38,81;47,27
+MGROS;cash;106;Nakit ve nakit benzerleri;27.783.954;29.482.562
+MGROS;short_term_investments;106;Finansal yatırımlar (Dönen varlıklar);126.509;28.173
+MGROS;inventory;106;Stoklar;41.241.056;40.775.672
+MGROS;current_assets;106;Toplam dönen varlıklar;76.260.429;75.516.831
+MGROS;total_assets;106;Toplam varlıklar;209.583.279;196.415.076
+MGROS;short_term_debt;106;Kısa vadeli borçlanmalar + Uzun vadeli borçlanmaların kısa vadeli kısımları;- + 6.122.845;845.290 + 5.468.220
+MGROS;current_liabilities;106;Toplam kısa vadeli yükümlülükler;96.259.374;92.951.112
+MGROS;long_term_debt;106;Uzun vadeli borçlanmalar;25.678.885;21.298.997
+MGROS;noncurrent_liabilities;106;Toplam uzun vadeli yükümlülükler;33.411.199;27.962.583
+MGROS;total_liabilities;106;Toplam yükümlülükler;129.670.573;120.913.695
+MGROS;equity;106;Ana ortaklığa ait özkaynaklar;79.034.025;75.013.264
+MGROS;operating_cash_flow;109;İşletme faaliyetlerinden sağlanan net nakit;28.655.001;35.816.310
+MGROS;capex;109;Maddi ve maddi olmayan duran varlık alımlarından kaynaklanan nakit çıkışları;(13.813.419);(12.963.466)
+MGROS;depreciation_amortization;109;Amortisman ve itfa gideri ile ilgili düzeltmeler;16.070.079;13.059.757
+MGROS;dividends_paid;109;Ödenen temettüler;(2.059.095);(2.635.281)
+MGROS;lease_payments;109;Kira sözleşmelerinden kaynaklanan borç ödemelerine ilişkin nakit çıkışları;(8.140.985);(5.992.306)
+MGROS;buybacks;;;;
+FROTO;revenue;132;Hasılat;830.827.933;778.801.036
+FROTO;cost_of_revenue;132;Satışların Maliyeti (-);(761.444.215);(707.328.208)
+FROTO;gross_profit;132;Brüt Kar;69.383.718;71.472.828
+FROTO;marketing_expenses;132;Pazarlama Giderleri (-);(16.929.773);(13.717.279)
+FROTO;admin_expenses;132;Genel Yönetim Giderleri (-);(9.254.212);(11.517.211)
+FROTO;rnd_expenses;132;Araştırma Ve Geliştirme Giderleri (-);(8.300.055);(8.076.120)
+FROTO;operating_income;132;Esas Faaliyet Karı;42.603.202;37.938.380
+FROTO;finance_costs;132;Finansman Giderleri (-);(56.632.740);(46.269.904)
+FROTO;monetary_gain;132;Net Parasal Pozisyon Kazançları;15.873.390;29.700.418
+FROTO;pretax_income;132;Sürdürülen Faaliyetler Vergi Öncesi Karı;39.466.789;48.439.510
+FROTO;income_tax;132;Sürdürülen Faaliyetler Vergi Geliri / (Gideri);(5.480.654);2.429.789
+FROTO;net_income;132;Dönem Karı;33.986.135;50.869.299
+FROTO;eps;132;Nominal Değeri 1 Kr Olan Pay Başına Kazanç;9,69 Kr;14,50 Kr
+FROTO;cash;130;Nakit Ve Nakit Benzerleri;63.973.964;29.228.333
+FROTO;short_term_investments;;;;
+FROTO;inventory;130;Stoklar;49.331.040;57.575.748
+FROTO;current_assets;130;Dönen Varlıklar;223.456.658;201.532.210
+FROTO;total_assets;130;Duran Varlıklar (printing error in the report: this is the total, equal to Toplam Kaynaklar);450.780.450;427.716.001
+FROTO;short_term_debt;131;Kısa Vadeli Borçlanmalar: Banka Kredileri + Uzun Vadeli Borçlanmaların Kısa Vadeli Kısımları: Banka Kredileri + İhraç Edilmiş Borçlanma Araçları + Kiralama + Diğer;20.224.315 + 41.029.457 + 1.467.201 + 623.579 + -;21.598.501 + 25.780.789 + 1.578.343 + 437.268 + 9.320.078
+FROTO;current_liabilities;131;Kısa Vadeli Yükümlülükler;180.623.530;161.522.222
+FROTO;long_term_debt;131;Uzun Vadeli Borçlanmalar: Banka Kredileri + İhraç Edilmiş Borçlanma Araçları + Kiralama + Diğer;70.964.952 + 20.217.785 + 1.443.968 + 7.196.223;73.047.884 + 21.741.029 + 1.753.902 + 6.729.787
+FROTO;noncurrent_liabilities;131;Uzun Vadeli Yükümlülükler;114.136.231;115.375.453
+FROTO;total_liabilities;;;;
+FROTO;equity;131;Özkaynaklar;156.020.689;150.818.326
+FROTO;operating_cash_flow;135;İşletme Faaliyetlerinden Nakit Akışları;105.099.896;43.990.396
+FROTO;capex;135;Maddi Duran Varlık Alımından + Maddi Olmayan Duran Varlık Alımından Kaynaklanan Nakit Çıkışları;(25.366.724) + (5.761.146);(48.107.679) + (5.403.525)
+FROTO;depreciation_amortization;135;Amortisman Ve İtfa Gideri İle İlgili Düzeltmeler;17.205.394;14.021.732
+FROTO;dividends_paid;135;Ödenen Temettüler;(28.554.532);(30.798.706)
+FROTO;lease_payments;135;Kira Sözleşmelerinden Kaynaklanan Borç Ödemelerine İlişkin Nakit Çıkışları;(1.093.886);(906.837)
+FROTO;buybacks;;;;
+TCELL;revenue;278;TOPLAM HASILAT;241.470.821;218.160.030
+TCELL;cost_of_revenue;278;TOPLAM MALİYET;(173.124.438);(164.325.650)
+TCELL;gross_profit;278;BRÜT KAR;68.346.383;53.834.380
+TCELL;marketing_expenses;278;Pazarlama giderleri (-);(16.880.722);(14.330.980)
+TCELL;admin_expenses;278;Genel yönetim giderleri (-);(9.948.315);(9.057.569)
+TCELL;rnd_expenses;;;;
+TCELL;operating_income;278;ESAS FAALİYET KARI;73.436.427;46.366.651
+TCELL;finance_costs;278;Finansman giderleri (-);(49.433.750);(33.423.869)
+TCELL;monetary_gain;278;Parasal kazanç / (kayıp);1.598.366;7.657.905
+TCELL;pretax_income;278;SÜRDÜRÜLEN FAALİYETLER VERGİ ÖNCESİ KARI;31.190.252;20.881.165
+TCELL;income_tax;278;Sürdürülen faaliyetler vergi (gideri) geliri;(13.398.842);(6.369.264)
+TCELL;net_income;278;Dönem karı dağılımı: Ana ortaklık payları;17.604.007;30.790.359
+TCELL;eps;278;Pay başına kazanç (Tam TL);8,08;14,12
+TCELL;cash;276;Nakit ve nakit benzerleri;91.828.282;90.229.753
+TCELL;short_term_investments;276;Finansal yatırımlar (Dönen Varlıklar);14.158.967;9.006.722
+TCELL;inventory;276;Stoklar;897.953;883.014
+TCELL;current_assets;276;TOPLAM DÖNEN VARLIKLAR;156.628.647;148.814.938
+TCELL;total_assets;276;TOPLAM VARLIKLAR;500.572.832;450.630.372
+TCELL;short_term_debt;277;Kısa vadeli borçlanmalar + Uzun vadeli borçlanmaların kısa vadeli kısımları;13.460.058 + 22.456.208;24.321.492 + 43.618.296
+TCELL;current_liabilities;277;TOPLAM KISA VADELİ YÜKÜMLÜLÜKLER;91.990.404;118.894.734
+TCELL;long_term_debt;277;Uzun vadeli borçlanmalar;122.732.860;68.633.607
+TCELL;noncurrent_liabilities;277;TOPLAM UZUN VADELİ YÜKÜMLÜLÜKLER;149.249.359;87.010.792
+TCELL;total_liabilities;277;TOPLAM YÜKÜMLÜLÜKLER;241.239.763;205.905.526
+TCELL;equity;277;Ana ortaklığa ait özkaynaklar;259.333.069;244.724.846
+TCELL;operating_cash_flow;280;A. İŞLETME FAALİYETLERİNDEN NAKİT AKIŞLARI;112.145.841;98.185.358
+TCELL;capex;280;Maddi duran varlık alımından + Maddi olmayan duran varlık alımından kaynaklanan nakit çıkışları;(43.967.866) + (27.808.416);(40.182.441) + (26.480.747)
+TCELL;depreciation_amortization;280;Amortisman ve itfa gideri ile ilgili düzeltmeler;63.349.421;62.077.212
+TCELL;dividends_paid;280;Ödenen temettüler;(8.985.749);(9.574.277)
+TCELL;lease_payments;280;Kira sözleşmelerinden kaynaklanan borç ödemelerine ilişkin nakit çıkışları;(9.036.861);(7.491.591)
+TCELL;buybacks;280;İşletmenin kendi paylarını almasından kaynaklanan nakit çıkışları;(257.576);(429.322)
+THYAO;revenue;149;Hasılat;955.472;745.430
+THYAO;cost_of_revenue;149;Satışların Maliyeti (-);(799.912);(602.522)
+THYAO;gross_profit;149;BRÜT KAR;155.560;142.908
+THYAO;marketing_expenses;149;Pazarlama Giderleri (-);(71.251);(60.283)
+THYAO;admin_expenses;149;Genel Yönetim Giderleri (-);(20.774);(18.675)
+THYAO;rnd_expenses;;;;
+THYAO;operating_income;149;ESAS FAALİYET KARI;90.129;80.393
+THYAO;finance_costs;149;Finansman Giderleri (-);(41.809);(50.335)
+THYAO;monetary_gain;149;Net Parasal Pozisyon Kazançları;79;78
+THYAO;pretax_income;149;SÜRDÜRÜLEN FAALİYETLER VERGİ ÖNCESİ KARI;137.578;121.421
+THYAO;income_tax;149;Sürdürülen Faaliyetler Vergi Geliri;(19.461);(8.064)
+THYAO;net_income;149;DÖNEM KARININ DAĞILIMI: Ana Ortaklık Payları;118.208;113.378
+THYAO;eps;149;Pay Başına Kar (Kr);85,60;82,15
+THYAO;cash;148;Nakit ve Nakit Benzerleri;86.035;95.992
+THYAO;short_term_investments;148;Finansal Yatırımlar (Dönen Varlıklar);182.732;118.030
+THYAO;inventory;148;Stoklar;41.472;23.661
+THYAO;current_assets;148;TOPLAM DÖNEN VARLIKLAR;436.412;341.910
+THYAO;total_assets;148;TOPLAM VARLIKLAR;1.996.745;1.399.606
+THYAO;short_term_debt;148;Kısa Vadeli Borçlanmalar: Banka Kredileri + Uzun Vadeli Borçlanmaların Kısa Vadeli Kısımları: Banka Kredileri (ilişkili) + Banka Kredileri + Kiralama;70.069 + - + 6.215 + 86.152;55.536 + 164 + 10.139 + 64.571
+THYAO;current_liabilities;148;TOPLAM KISA VADELİ YÜKÜMLÜLÜKLER;442.076;339.533
+THYAO;long_term_debt;148;Uzun Vadeli Borçlanmalar: Banka Kredileri + Kiralama İşlemlerinden Borçlanmalar;48.993 + 552.824;1.176 + 358.353
+THYAO;noncurrent_liabilities;148;TOPLAM UZUN VADELİ YÜKÜMLÜLÜKLER;643.413;380.061
+THYAO;total_liabilities;;;;
+THYAO;equity;148;Ana ortaklığa ait özkaynaklar;911.222;679.887
+THYAO;operating_cash_flow;150;İşletme Faaliyetlerinden Kaynaklanan Net Nakit;185.813;156.474
+THYAO;capex;150;Maddi ve Maddi Olmayan Duran Varlık Alımından Kaynaklanan Nakit Çıkışları;(80.117);(43.963)
+THYAO;depreciation_amortization;150;Amortisman ve İtfa Gideri İle İlgili Düzeltmeler;94.682;72.306
+THYAO;dividends_paid;150;Ödenen Temettüler;(8.951);-
+THYAO;lease_payments;150;Kira Sözleşmelerinden Kaynaklanan Borç Ödemelerine İlişkin Nakit Çıkışları;(82.311);(61.522)
+THYAO;buybacks;150;İşletmenin Kendi Paylarını Almasından Kaynaklanan Nakit Çıkışları;(273);(198)
+SOKM;revenue;112;Hasılat;278.811.712.930;264.629.946.477
+SOKM;cost_of_revenue;112;Satışların maliyeti (-);(221.547.149.499);(216.258.495.303)
+SOKM;gross_profit;112;Brüt kar;57.264.563.431;48.371.451.174
+SOKM;marketing_expenses;112;Pazarlama ve satış giderleri (-);(58.601.384.950);(56.117.700.857)
+SOKM;admin_expenses;112;Genel yönetim giderleri (-);(2.428.409.771);(2.486.258.949)
+SOKM;rnd_expenses;;;;
+SOKM;operating_income;112;Faaliyet karı / (zararı);(6.516.286.902);(11.413.492.835)
+SOKM;finance_costs;112;Finansman giderleri (-);(8.341.411.147);(7.312.019.213)
+SOKM;monetary_gain;112;Net parasal pozisyon kazançları;12.603.521.670;15.075.967.327
+SOKM;pretax_income;112;Sürdürülen faaliyetlerden vergi öncesi kar / (zarar);78.081.994;(1.379.884.920)
+SOKM;income_tax;112;Ertelenmiş vergi geliri / (gideri);(2.006.288.737);1.460.047.763
+SOKM;net_income;112;Dönem karının dağılımı: Ana ortaklık payları;(1.928.206.743);80.162.843
+SOKM;eps;112;Pay başına kazanç / (kayıp);(3,2500);0,1351
+SOKM;cash;111;Nakit ve nakit benzerleri;9.324.129.002;7.568.658.544
+SOKM;short_term_investments;;;;
+SOKM;inventory;111;Stoklar;35.178.322.117;31.064.358.868
+SOKM;current_assets;111;Toplam Dönen Varlıklar;47.408.817.166;42.885.097.268
+SOKM;total_assets;111;TOPLAM VARLIKLAR;105.668.888.891;98.877.955.009
+SOKM;short_term_debt;112;Kiralama işlemlerinden kaynaklanan yükümlülükler;4.350.051.947;3.739.290.863
+SOKM;current_liabilities;112;Toplam Kısa Vadeli Yükümlülükler;55.040.595.984;49.163.907.835
+SOKM;long_term_debt;112;Kiralama işlemlerinden kaynaklanan yükümlülükler;10.080.233.740;8.664.936.965
+SOKM;noncurrent_liabilities;112;Toplam Uzun Vadeli Yükümlülükler;15.166.420.386;11.984.857.604
+SOKM;total_liabilities;;;;
+SOKM;equity;112;Ana ortaklığa ait özkaynaklar;35.461.872.521;37.729.189.570
+SOKM;operating_cash_flow;113;İşletme faaliyetlerinden elde edilen nakit;22.286.982.816;24.023.670.510
+SOKM;capex;113;Maddi duran varlık alımından + Maddi olmayan duran varlık alımından kaynaklanan nakit çıkışları;(4.824.690.984) + (337.076.851);(6.698.418.001) + (282.557.482)
+SOKM;depreciation_amortization;113;Amortisman ve itfa gideri ile ilgili düzeltmeler;11.534.223.723;10.237.802.291
+SOKM;dividends_paid;113;Ödenen temettü;--;(2.309.882.332)
+SOKM;lease_payments;113;Kiralama yükümlülüklerinden kaynaklanan borç ödemelerine ilişkin nakit çıkışları;(7.218.840.030);(6.370.623.416)
+SOKM;buybacks;;;;
+TOASO;revenue;166;Hasılat;319.413.508;157.419.715
+TOASO;cost_of_revenue;166;Satışların maliyeti (-);(301.107.616);(141.996.375)
+TOASO;gross_profit;166;Brüt kâr;20.627.311;17.502.756
+TOASO;marketing_expenses;166;Pazarlama giderleri (-);(12.014.928);(5.971.631)
+TOASO;admin_expenses;166;Genel yönetim giderleri (-);(4.434.404);(4.777.256)
+TOASO;rnd_expenses;166;Araştırma ve geliştirme giderleri (-);(1.661.323);(2.721.761)
+TOASO;operating_income;166;Esas faaliyet kârı/(zararı);3.605.149;5.395.870
+TOASO;finance_costs;166;Finansman giderleri (-);(5.388.201);(6.190.574)
+TOASO;monetary_gain;166;Net parasal pozisyon kazançları/(kayıpları);(53.151);(6.305.513)
+TOASO;pretax_income;166;Sürdürülen faaliyetler vergi öncesi kârı;8.838.191;6.400.590
+TOASO;income_tax;166;Dönem vergi geliri/(gideri), toplam satırı;(484.258);433.873
+TOASO;net_income;166;Net dönem kârının dağılımı: Ana ortaklık payları;8.353.933;6.834.463
+TOASO;eps;166;Pay başına kazanç (Kr);16,71;13,67
+TOASO;cash;164;Nakit ve nakit benzerleri;19.967.321;25.806.496
+TOASO;short_term_investments;164;Finansal yatırımlar (Dönen varlıklar);171.293;106.278
+TOASO;inventory;164;Stoklar;16.855.555;11.389.226
+TOASO;current_assets;164;Toplam Dönen Varlıklar;120.393.022;82.090.610
+TOASO;total_assets;164;Toplam Varlıklar;173.524.206;119.975.884
+TOASO;short_term_debt;165;Uzun vadeli borçlanmaların kısa vadeli kısmı;16.253.582;14.315.835
+TOASO;current_liabilities;165;Toplam kısa vadeli yükümlülükler;70.790.631;34.707.387
+TOASO;long_term_debt;165;Uzun vadeli borçlanmalar;37.415.420;22.204.378
+TOASO;noncurrent_liabilities;165;Toplam uzun vadeli yükümlülükler;42.702.328;23.616.098
+TOASO;total_liabilities;165;Toplam yükümlülükler;113.492.959;58.323.485
+TOASO;equity;165;Toplam özkaynaklar;60.031.247;61.652.399
+TOASO;operating_cash_flow;170;A. İşletme faaliyetlerinden nakit akışları;2.655.374;(9.629.971)
+TOASO;capex;170;Maddi ve maddi olmayan duran varlık alımından kaynaklanan nakit çıkışları;(8.723.589);(8.973.350)
+TOASO;depreciation_amortization;170;Amortisman ve itfa giderleri ile ilgili düzeltmeler;7.480.950;8.114.794
+TOASO;dividends_paid;170;Ödenen temettüler;(7.135.514);(16.424.021)
+TOASO;lease_payments;170;Kira sözleşmelerinden kaynaklanan borç ödemelerine ilişkin nakit çıkışları;(23.353);(26.143)
+TOASO;buybacks;;;;

@@ -1,0 +1,52 @@
+[project]
+name = "filing-comps"
+version = "1.0.0"
+description = "Local AI reads annual reports into a comparison table where every number links to its source."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+dependencies = [
+    "httpx>=0.27",
+    "lxml>=5",
+    "openpyxl>=3.1",
+    "typer>=0.12",
+    "rich>=13",
+    "pypdfium2>=5",
+    "pillow>=11",
+    "fastapi>=0.170.1",
+    "uvicorn>=0.58.0",
+    "keyring>=25.7.0",
+    "cryptography>=51.0.1",
+]
+
+[project.scripts]
+filing-comps = "filing_comps.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/filing_comps"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+ignore = ["B008"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/filing_comps/finder.py" = ["E501"]  # frozen: its hash is stored in every run
+"src/filing_comps/tool/*.py" = ["E501"]  # official tag names and full sentences can be longer than a line
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.format]
+# The PDF reader is a frozen experiment. Even a new layout of extract.py changes its fingerprint.
+exclude = ["src/filing_comps/[!t]*.py", "src/filing_comps/pdf/**", "tests/test_[!t]*.py", "tests/test_tu*.py", "tests/conftest.py"]

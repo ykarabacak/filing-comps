@@ -1,0 +1,59 @@
+Inhibitor Therapeutics debt number not on statement truth N x 1 got 61613.0 LongTermDebtAndCapitalLeaseObligationsCurrent []
+Larimar Therapeutics,  pretax_income number not on statement truth N x 1000 got -165673000 IncomeLossFromContinuingOperationsBeforeIncomeTaxe []
+Larimar Therapeutics,  income_tax number not on statement truth N x 1000 got 0 IncomeTaxExpenseBenefit []
+Larimar Therapeutics,  eps_diluted missing: not confirmed truth -2.27 x 1000 got None  [('Diluted net loss per share (one part)', -2.27), ('Diluted net loss per share (one part)', -1.19)]
+Larimar Therapeutics,  shares_diluted missing: not confirmed truth 72947.927 x 1000 got None  [('Weighted-average shares used in computin', 72947927.0), ('Weighted-average shares used in computin', 250000.0)]
+Centuri Holdings, Inc. interest_expense cautious: no line, says not confirmed truth 78428/N x 1000 got None  [('Interest expense, net', 78428000.0)]
+Churchill Capital Corp interest_expense cautious: no line, says not confirmed truth N x 1 got None  [('Interest income earned on marketable sec', 12494752.0)]
+Churchill Capital Corp eps_diluted missing: not confirmed truth 0.23 x 1 got None  [('Diluted net income per share (one part)', 0.23), ('Diluted net income per share (one part)', 0.23)]
+NORTHERN DYNASTY MINER revenue cautious: no line, says not confirmed truth N x 1000 got None  []
+NORTHERN DYNASTY MINER cost_of_revenue cautious: no line, says not confirmed truth N x 1000 got None  []
+NORTHERN DYNASTY MINER gross_profit cautious: no line, says not confirmed truth N x 1000 got None  []
+NORTHERN DYNASTY MINER interest_expense WRONG number truth 902/N x 1000 got 71000 InterestExpense []
+NORTHERN DYNASTY MINER debt missing: not confirmed truth 2647 x 1000 got None  [('Convertible notes liability', 2647000.0), ('Derivative on convertible notes', 97799000.0)]
+NORTHERN DYNASTY MINER eps_diluted missing: not found truth -0.19 x 1000 got None  []
+NORTHERN DYNASTY MINER dividend_per_share cautious: no line, says not confirmed truth N x 1000 got None  []
+Vicarious Surgical Inc interest_expense cautious: no line, says not confirmed truth N x 1000 got None  [('Interest and other income, net', 973000.0)]
+Vicarious Surgical Inc pretax_income number not on statement truth N x 1000 got -50182000 IncomeLossFromContinuingOperationsBeforeIncomeTaxe []
+Vicarious Surgical Inc eps_diluted missing: not confirmed truth -8.19 x 1000 got None  [('Net loss per share of Class A and Class ', -8.19), ('Net loss per share of Class A and Class ', -8.19)]
+Palmer Square Capital  revenue WRONG: says not reported, but it is truth 124394762 x 1 got None  []
+Palmer Square Capital  dividends_paid missing: not confirmed truth 55279319 x 1 got None  [('(Increase)/decrease in interest and divi', 2913619.0)]
+Palmer Square Capital  eps_diluted missing: not confirmed truth -0.10 x 1 got None EarningsPerShareDiluted [('Filed as EarningsPerShareDiluted', 1.66)]
+9F Inc. revenue WRONG number truth 289880 x 1000 got 134308000 Revenues []
+9F Inc. interest_expense cautious: no line, says not confirmed truth N x 1000 got None  [('Interest income and realized gain of inv', 182418000.0)]
+9F Inc. short_term_investments missing: not confirmed truth 2847627/3846/2851473 x 1000 got None  [('Investment in marketable securities', 2847627000.0)]
+VIEMED HEALTHCARE, INC interest_expense cautious: no line, says not confirmed truth 1182/N x 1000 got None  [('Interest expense, net', -1182000.0)]
+IP STRATEGY HOLDINGS,  dividend_per_share number not on statement truth N x 1 got 0 CommonStockDividendsPerShareDeclared []
+iOThree Ltd interest_expense missing: not confirmed truth 64749 x 1 got None  [('Finance cost', -64749.0)]
+ENERGY CO OF MINAS GER dividends_paid missing: not confirmed truth 3968 x 1000000 got None  [('Interest on capital and dividends paid', -3968000000.0)]
+ENERGY CO OF MINAS GER short_term_investments missing: not confirmed truth 760 x 1000000 got None  [('Marketable securities', 760000000.0)]
+ENERGY CO OF MINAS GER eps_diluted missing: not confirmed truth 1.73 x 1000000 got None  [('Diluted earnings (loss) per share (one p', 1.73), ('Diluted earnings (loss) per share (one p', 1.73)]
+Infobird Co., Ltd net_income WRONG number truth -57185933 x 1 got -53625096 NetIncomeLoss []
+SOL Strategies Inc. operating_income missing: not confirmed truth -100806914 x 1 got None  [('Net operating (loss) income', -100806914.0)]
+SOL Strategies Inc. interest_expense missing: not confirmed truth 3782038 x 1 got None  [('Interest expense and accretion', 3782038.0)]
+SOL Strategies Inc. cash WRONG number truth 1406080 x 1 got 1406080000.0 CashAndCashEquivalents []
+SOL Strategies Inc. current_assets WRONG number truth 1936741/N x 1 got 1936741000.0 CurrentAssets []
+SOL Strategies Inc. current_liabilities WRONG number truth 34668783/N x 1 got 34668783000.0 CurrentLiabilities []
+SOL Strategies Inc. debt missing: not confirmed truth 53163871 x 1 got None  [('Note payable', 8088962000.0), ('Convertible debentures', 8122665000.0), ('Convertible debentures', 22953043000.0), ('Credit facility', 13999201000.0)]
+SOL Strategies Inc. total_assets WRONG number truth 116070875 x 1 got 116070875000.0 Assets []
+SOL Strategies Inc. total_liabilities WRONG number truth 60787726 x 1 got 60787726000.0 Liabilities []
+SOL Strategies Inc. equity WRONG number truth 55283149 x 1 got 55283149000.0 EquityAttributableToOwnersOfParent []
+Orion Properties Inc. interest_expense cautious: no line, says not confirmed truth 31525/N x 1000 got None  [('Interest expense, net', -31525000.0)]
+Orion Properties Inc. capex missing: not confirmed truth 51692 x 1000 got None  [('Investment in real estate assets', 0.0), ('Capital expenditures and leasing costs', -51692000.0)]
+Winchester Bancorp, In capex missing: not confirmed truth 142 x 1000 got None  [('Purchase of premises and equipment, net', -142000.0)]
+Winchester Bancorp, In buybacks number not on statement truth N x 1000 got 0 PaymentsForRepurchaseOfCommonStock []
+Winchester Bancorp, In short_term_investments number not on statement truth N x 1000 got 0 MarketableSecuritiesCurrent []
+Winchester Bancorp, In debt missing: not confirmed truth 158158 x 1000 got None  [('Federal Home Loan Bank advances', 158158000.0)]
+NORTHPOINTE BANCSHARES short_term_investments cautious: no line, says not confirmed truth N x 1000 got None  [('Debt securities available for sale', 4738000.0)]
+NORTHPOINTE BANCSHARES debt missing: not confirmed truth 1536415 x 1000 got None  [('Borrowings, subordinated debentures, and', 1439500000.0), ('Borrowings, subordinated debentures, and', 91915000.0), ('Borrowings, subordinated debentures, and', 5000000.0)]
+
+338 right number
+152 right: says not reported
+19 missing: not confirmed
+11 cautious: no line, says not confirmed
+9 not judged
+9 WRONG number
+7 number not on statement
+5 right number, and shows a later change
+1 missing: not found
+1 WRONG: says not reported, but it is

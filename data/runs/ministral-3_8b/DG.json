@@ -1,0 +1,179 @@
+{
+ "model": "ministral-3:8b",
+ "ticker": "DG",
+ "fingerprint": "5866a226fbdd",
+ "statements": {
+  "income": {
+   "answer": {
+    "current_column": "A: For the Year Ended January 30, 2026",
+    "prior_column": "B: For the Year Ended January 31, 2025",
+    "units": "thousands",
+    "share_units": "thousands",
+    "revenue": {
+     "row": "R1",
+     "current": "$42,724,369",
+     "prior": "$40,612,308"
+    },
+    "cost_of_revenue": {
+     "row": "R2",
+     "current": "29,624,680",
+     "prior": "28,594,811"
+    },
+    "gross_profit": {
+     "row": "R3",
+     "current": "13,099,689",
+     "prior": "12,017,497"
+    },
+    "operating_income": {
+     "row": "R5",
+     "current": "2,203,668",
+     "prior": "1,714,074"
+    },
+    "interest_expense": {
+     "row": "R6",
+     "current": "230,567",
+     "prior": "274,320"
+    },
+    "pretax_income": {
+     "row": "R8",
+     "current": "1,964,592",
+     "prior": "1,439,754"
+    },
+    "income_tax": {
+     "row": "R9",
+     "current": "452,281",
+     "prior": "314,501"
+    },
+    "net_income": {
+     "row": "R10",
+     "current": "$1,512,311",
+     "prior": "$1,125,253"
+    },
+    "eps_diluted": {
+     "row": "R13",
+     "current": "$6.85",
+     "prior": "$5.11"
+    },
+    "shares_diluted": {
+     "row": "R16",
+     "current": "220,814",
+     "prior": "220,027"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: For the Year Ended January 30, 2026\",\n  \"prior_column\": \"B: For the Year Ended January 31, 2025\",\n  \"units\": \"thousands\",\n\n  \"share_units\": \"thousands\",\n\n  \"revenue\": {\n    \"row\": \"R1\",\n    \"current\": \"$42,724,369\",\n    \"prior\": \"$40,612,308\"\n  },\n\n  \"cost_of_revenue\": {\n    \"row\": \"R2\",\n    \"current\": \"29,624,680\",\n    \"prior\": \"28,594,811\"\n  },\n\n  \"gross_profit\": {\n    \"row\": \"R3\",\n    \"current\": \"13,099,689\",\n    \"prior\": \"12,017,497\"\n  },\n\n  \"operating_income\": {\n    \"row\": \"R5\",\n    \"current\": \"2,203,668\",\n    \"prior\": \"1,714,074\"\n  },\n\n  \"interest_expense\": {\n    \"row\": \"R6\",\n    \"current\": \"230,567\",\n    \"prior\": \"274,320\"\n  },\n\n  \"pretax_income\": {\n    \"row\": \"R8\",\n    \"current\": \"1,964,592\",\n    \"prior\": \"1,439,754\"\n  },\n\n  \"income_tax\": {\n    \"row\": \"R9\",\n    \"current\": \"452,281\",\n    \"prior\": \"314,501\"\n  },\n\n  \"net_income\": {\n    \"row\": \"R10\",\n    \"current\": \"$1,512,311\",\n    \"prior\": \"$1,125,253\"\n  },\n\n  \"eps_diluted\": {\n    \"row\": \"R13\",\n    \"current\": \"$6.85\",\n    \"prior\": \"$5.11\"\n  },\n\n  \"shares_diluted\": {\n    \"row\": \"R16\",\n    \"current\": \"220,814\",\n    \"prior\": \"220,027\"\n  }\n}",
+   "seconds": 26.65,
+   "load_seconds": 0.0,
+   "tokens_in": 1556,
+   "tokens_out": 543,
+   "generation_seconds": 23.8
+  },
+  "balance": {
+   "answer": {
+    "current_column": "A: January 30, 2026",
+    "prior_column": "B: January 31, 2025",
+    "units": "thousands",
+    "share_units": "thousands",
+    "cash": {
+     "row": "R3",
+     "current": "$1,138,501",
+     "prior": "$932,576"
+    },
+    "inventory": {
+     "row": "R4",
+     "current": "$6,331,861",
+     "prior": "$6,711,242"
+    },
+    "current_assets": {
+     "row": "R7",
+     "current": "$7,897,803",
+     "prior": "$8,163,925"
+    },
+    "total_assets": {
+     "row": "R13",
+     "current": "$30,963,730",
+     "prior": "$31,132,733"
+    },
+    "short_term_borrowings": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "current_long_term_debt": {
+     "row": "R16",
+     "current": "$14,401",
+     "prior": "$519,463"
+    },
+    "current_liabilities": {
+     "row": "R21",
+     "current": "$6,961,135",
+     "prior": "$6,868,702"
+    },
+    "long_term_debt": {
+     "row": "R22",
+     "current": "$4,565,881",
+     "prior": "$5,719,025"
+    },
+    "total_liabilities": {
+     "row": "R26",
+     "current": "$22,451,768",
+     "prior": "$23,719,026"
+    },
+    "equity": {
+     "row": "R34",
+     "current": "$8,511,962",
+     "prior": "$7,413,707"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: January 30, 2026\",\n  \"prior_column\": \"B: January 31, 2025\",\n  \"units\": \"thousands\",\n  \"share_units\": \"thousands\",\n\n  \"cash\": {\n    \"row\": \"R3\",\n    \"current\": \"$1,138,501\",\n    \"prior\": \"$932,576\"\n  },\n\n  \"inventory\": {\n    \"row\": \"R4\",\n    \"current\": \"$6,331,861\",\n    \"prior\": \"$6,711,242\"\n  },\n\n  \"current_assets\": {\n    \"row\": \"R7\",\n    \"current\": \"$7,897,803\",\n    \"prior\": \"$8,163,925\"\n  },\n\n  \"total_assets\": {\n    \"row\": \"R13\",\n    \"current\": \"$30,963,730\",\n    \"prior\": \"$31,132,733\"\n  },\n\n  \"short_term_borrowings\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n\n  \"current_long_term_debt\": {\n    \"row\": \"R16\",\n    \"current\": \"$14,401\",\n    \"prior\": \"$519,463\"\n  },\n\n  \"current_liabilities\": {\n    \"row\": \"R21\",\n    \"current\": \"$6,961,135\",\n    \"prior\": \"$6,868,702\"\n  },\n\n  \"long_term_debt\": {\n    \"row\": \"R22\",\n    \"current\": \"$4,565,881\",\n    \"prior\": \"$5,719,025\"\n  },\n\n  \"total_liabilities\": {\n    \"row\": \"R26\",\n    \"current\": \"$22,451,768\",\n    \"prior\": \"$23,719,026\"\n  },\n\n  \"equity\": {\n    \"row\": \"R34\",\n    \"current\": \"$8,511,962\",\n    \"prior\": \"$7,413,707\"\n  }\n}",
+   "seconds": 28.01,
+   "load_seconds": 0.0,
+   "tokens_in": 1975,
+   "tokens_out": 528,
+   "generation_seconds": 23.37
+  },
+  "cashflow": {
+   "answer": {
+    "current_column": "A: For the Year Ended January 30, 2026",
+    "prior_column": "B: For the Year Ended January 31, 2025",
+    "units": "thousands",
+    "share_units": "thousands",
+    "operating_cash_flow": {
+     "row": "R16",
+     "current": "$3,634,500",
+     "prior": "$2,996,064"
+    },
+    "capex": {
+     "row": "R18",
+     "current": "$(1,241,162)",
+     "prior": "$(1,309,888)"
+    },
+    "depreciation_amortization": {
+     "row": "R4",
+     "current": "$1,046,318",
+     "prior": "$971,703"
+    },
+    "stock_compensation": {
+     "row": "R7",
+     "current": "$91,453",
+     "prior": "$58,738"
+    },
+    "dividends_paid": {
+     "row": "R28",
+     "current": "$(519,510)",
+     "prior": "$(518,983)"
+    },
+    "buybacks": {
+     "row": null,
+     "current": null,
+     "prior": null
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: For the Year Ended January 30, 2026\",\n  \"prior_column\": \"B: For the Year Ended January 31, 2025\",\n  \"units\": \"thousands\",\n\n  \"share_units\": \"thousands\",\n\n  \"operating_cash_flow\": {\n    \"row\": \"R16\",\n    \"current\": \"$3,634,500\",\n    \"prior\": \"$2,996,064\"\n  },\n\n  \"capex\": {\n    \"row\": \"R18\",\n    \"current\": \"$(1,241,162)\",\n    \"prior\": \"$(1,309,888)\"\n  },\n\n  \"depreciation_amortization\": {\n    \"row\": \"R4\",\n    \"current\": \"$1,046,318\",\n    \"prior\": \"$971,703\"\n  },\n\n  \"stock_compensation\": {\n    \"row\": \"R7\",\n    \"current\": \"$91,453\",\n    \"prior\": \"$58,738\"\n  },\n\n  \"dividends_paid\": {\n    \"row\": \"R28\",\n    \"current\": \"$(519,510)\",\n    \"prior\": \"$(518,983)\"\n  },\n\n  \"buybacks\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  }\n}",
+   "seconds": 21.36,
+   "load_seconds": 0.0,
+   "tokens_in": 2274,
+   "tokens_out": 338,
+   "generation_seconds": 15.08
+  }
+ }
+}

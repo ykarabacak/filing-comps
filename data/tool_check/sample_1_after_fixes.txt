@@ -1,0 +1,49 @@
+GARMIN LTD                 buybacks               missing. Expected 181011, got None
+FLANIGANS ENTERPRISES INC  cost_of_revenue        too careful: there is no line. Expected N, got None
+DOUGLAS DYNAMICS, INC      interest_expense       too careful: there is no line. Expected N, got None
+Alto Neuroscience, Inc.    income_tax             from the notes, not on the statement. Expected N, got 0
+Nexalin Technology, Inc.   interest_expense       too careful: there is no line. Expected N, got None
+LUXFER HOLDINGS PLC        interest_expense       from the notes, not on the statement. Expected N, got 3100000
+LITHIUM AMERICAS CORP.     pretax_income          from the notes, not on the statement. Expected N, got -86262000
+LITHIUM AMERICAS CORP.     income_tax             from the notes, not on the statement. Expected N, got 0
+LITHIUM AMERICAS CORP.     debt                   missing. Expected 511004, got None
+California BanCorp \ CA    revenue                too careful: there is no line. Expected N, got None
+California BanCorp \ CA    short_term_investments too careful: there is no line. Expected N, got None
+VenHub Global, Inc.        debt                   missing. Expected 8127879, got None
+CrossAmerica Partners LP   current_liabilities    a later change by the company. Expected 155217, got 149510000
+BOSTON PROPERTIES LTD PARTNERSHIP: shows 2014-12-31, expected 2025-12-31
+BOSTON PROPERTIES LTD PART revenue                WRONG number. Expected 3482279, got 2396998000
+BOSTON PROPERTIES LTD PART operating_income       from the notes, not on the statement. Expected N, got 810331000
+BOSTON PROPERTIES LTD PART interest_expense       WRONG number. Expected 653138, got 455743000
+BOSTON PROPERTIES LTD PART net_income             WRONG number. Expected 321104, got 509629000
+BOSTON PROPERTIES LTD PART operating_cash_flow    WRONG number. Expected 1245157, got 695553000
+BOSTON PROPERTIES LTD PART capex                  from the notes, not on the statement. Expected N, got 82479000
+BOSTON PROPERTIES LTD PART dividends_paid         WRONG number. Expected 643107, got 840264000
+BOSTON PROPERTIES LTD PART cash                   WRONG number. Expected 1478206, got 1763079000
+BOSTON PROPERTIES LTD PART debt                   WRONG number. Expected 15859483, got 10086984000.0
+BOSTON PROPERTIES LTD PART total_assets           WRONG number. Expected 25942364, got 19536260000
+BOSTON PROPERTIES LTD PART total_liabilities      WRONG number. Expected 18473924, got 11878506000
+BOSTON PROPERTIES LTD PART eps_diluted            WRONG number. Expected 1.82, got 2.92
+BOSTON PROPERTIES LTD PART shares_diluted         WRONG number. Expected 176397, got 170672000
+SiriusPoint Ltd            dividends_paid         missing. Expected 16.0, got None
+Legato Merger Corp. IV     interest_expense       too careful: there is no line. Expected N, got None
+Legato Merger Corp. IV     short_term_investments too careful: there is no line. Expected N, got None
+Legato Merger Corp. IV     debt                   too careful: there is no line. Expected N, got None
+Global-E Online Ltd.       interest_expense       too careful: there is no line. Expected N, got None
+Global-E Online Ltd.       short_term_investments missing. Expected 376976/302829, got None
+Global-E Online Ltd.       debt                   too careful: there is no line. Expected N, got None
+Masonglory Ltd             eps_diluted            missing. Expected -0.56, got None
+Pathfinder Bancorp, Inc.   revenue                too careful: there is no line. Expected N, got None
+Kyivstar Group Ltd.        cost_of_revenue        missing. Expected 123, got None
+Kyivstar Group Ltd.        debt                   missing. Expected 516, got None
+WESTERN ALLIANCE BANCORPOR revenue                too careful: there is no line. Expected N, got None
+WESTERN ALLIANCE BANCORPOR dividends_paid         missing. Expected 184.8, got None
+
+ 326 right number
+ 119 right: not reported
+  22 not judged
+  12 too careful: there is no line
+  11 WRONG number
+   9 missing
+   6 from the notes, not on the statement
+   1 a later change by the company

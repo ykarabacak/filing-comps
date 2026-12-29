@@ -1,0 +1,179 @@
+{
+ "model": "qwen3.5:4b",
+ "ticker": "NKE",
+ "fingerprint": "5866a226fbdd",
+ "statements": {
+  "income": {
+   "answer": {
+    "current_column": "A: YEAR ENDED MAY 31, 2026",
+    "prior_column": "B: YEAR ENDED MAY 31, 2025",
+    "units": "millions",
+    "share_units": "millions",
+    "revenue": {
+     "row": "R1",
+     "current": "$46,398",
+     "prior": "$46,309"
+    },
+    "cost_of_revenue": {
+     "row": "R2",
+     "current": "26,487",
+     "prior": "26,519"
+    },
+    "gross_profit": {
+     "row": "R3",
+     "current": "19,911",
+     "prior": "19,790"
+    },
+    "operating_income": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "interest_expense": {
+     "row": "R7",
+     "current": "(50)",
+     "prior": "(107)"
+    },
+    "pretax_income": {
+     "row": "R9",
+     "current": "3,900",
+     "prior": "3,885"
+    },
+    "income_tax": {
+     "row": "R10",
+     "current": "792",
+     "prior": "666"
+    },
+    "net_income": {
+     "row": "R11",
+     "current": "$3,108",
+     "prior": "$3,219"
+    },
+    "eps_diluted": {
+     "row": "R14",
+     "current": "$2.10",
+     "prior": "$2.16"
+    },
+    "shares_diluted": {
+     "row": "R17",
+     "current": "1,481.0",
+     "prior": "1,487.6"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: YEAR ENDED MAY 31, 2026\",\n  \"prior_column\": \"B: YEAR ENDED MAY 31, 2025\",\n  \"units\": \"millions\",\n  \"share_units\": \"millions\",\n  \"revenue\": {\n    \"row\": \"R1\",\n    \"current\": \"$46,398\",\n    \"prior\": \"$46,309\"\n  },\n  \"cost_of_revenue\": {\n    \"row\": \"R2\",\n    \"current\": \"26,487\",\n    \"prior\": \"26,519\"\n  },\n  \"gross_profit\": {\n    \"row\": \"R3\",\n    \"current\": \"19,911\",\n    \"prior\": \"19,790\"\n  },\n  \"operating_income\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n  \"interest_expense\": {\n    \"row\": \"R7\",\n    \"current\": \"(50)\",\n    \"prior\": \"(107)\"\n  },\n  \"pretax_income\": {\n    \"row\": \"R9\",\n    \"current\": \"3,900\",\n    \"prior\": \"3,885\"\n  },\n  \"income_tax\": {\n    \"row\": \"R10\",\n    \"current\": \"792\",\n    \"prior\": \"666\"\n  },\n  \"net_income\": {\n    \"row\": \"R11\",\n    \"current\": \"$3,108\",\n    \"prior\": \"$3,219\"\n  },\n  \"eps_diluted\": {\n    \"row\": \"R14\",\n    \"current\": \"$2.10\",\n    \"prior\": \"$2.16\"\n  },\n  \"shares_diluted\": {\n    \"row\": \"R17\",\n    \"current\": \"1,481.0\",\n    \"prior\": \"1,487.6\"\n  }\n}",
+   "seconds": 16.61,
+   "load_seconds": 0.01,
+   "tokens_in": 905,
+   "tokens_out": 498,
+   "generation_seconds": 14.43
+  },
+  "balance": {
+   "answer": {
+    "current_column": "A: MAY 31, 2026",
+    "prior_column": "B: MAY 31, 2025",
+    "units": "millions",
+    "share_units": "millions",
+    "cash": {
+     "row": "R3",
+     "current": "$7,563",
+     "prior": "$7,464"
+    },
+    "inventory": {
+     "row": "R6",
+     "current": "7,501",
+     "prior": "7,489"
+    },
+    "current_assets": {
+     "row": "R8",
+     "current": "24,603",
+     "prior": "23,362"
+    },
+    "total_assets": {
+     "row": "R14",
+     "current": "$38,410",
+     "prior": "$36,579"
+    },
+    "short_term_borrowings": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "current_long_term_debt": {
+     "row": "R17",
+     "current": "$2,000",
+     "prior": "$—"
+    },
+    "current_liabilities": {
+     "row": "R22",
+     "current": "12,547",
+     "prior": "10,566"
+    },
+    "long_term_debt": {
+     "row": "R23",
+     "current": "5,942",
+     "prior": "7,961"
+    },
+    "total_liabilities": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "equity": {
+     "row": "R35",
+     "current": "14,865",
+     "prior": "13,213"
+    }
+   },
+   "raw": "{\"current_column\": \"A: MAY 31, 2026\", \"prior_column\": \"B: MAY 31, 2025\", \"units\": \"millions\", \"share_units\": \"millions\", \"cash\": {\"row\": \"R3\", \"current\": \"$7,563\", \"prior\": \"$7,464\"}, \"inventory\": {\"row\": \"R6\", \"current\": \"7,501\", \"prior\": \"7,489\"}, \"current_assets\": {\"row\": \"R8\", \"current\": \"24,603\", \"prior\": \"23,362\"}, \"total_assets\": {\"row\": \"R14\", \"current\": \"$38,410\", \"prior\": \"$36,579\"}, \"short_term_borrowings\": {\"row\": null, \"current\": null, \"prior\": null}, \"current_long_term_debt\": {\"row\": \"R17\", \"current\": \"$2,000\", \"prior\": \"$—\"}, \"current_liabilities\": {\"row\": \"R22\", \"current\": \"12,547\", \"prior\": \"10,566\"}, \"long_term_debt\": {\"row\": \"R23\", \"current\": \"5,942\", \"prior\": \"7,961\"}, \"total_liabilities\": {\"row\": null, \"current\": null, \"prior\": null}, \"equity\": {\"row\": \"R35\", \"current\": \"14,865\", \"prior\": \"13,213\"}}",
+   "seconds": 13.31,
+   "load_seconds": 0.0,
+   "tokens_in": 1166,
+   "tokens_out": 355,
+   "generation_seconds": 10.68
+  },
+  "cashflow": {
+   "answer": {
+    "current_column": "A",
+    "prior_column": "B",
+    "units": "millions",
+    "share_units": "millions",
+    "operating_cash_flow": {
+     "row": "R14",
+     "current": "2,868",
+     "prior": "3,698"
+    },
+    "capex": {
+     "row": "R19",
+     "current": "(684)",
+     "prior": "(430)"
+    },
+    "depreciation_amortization": {
+     "row": "R4",
+     "current": "747",
+     "prior": "775"
+    },
+    "stock_compensation": {
+     "row": "R6",
+     "current": "715",
+     "prior": "709"
+    },
+    "dividends_paid": {
+     "row": "R26",
+     "current": "(2,407)",
+     "prior": "(2,300)"
+    },
+    "buybacks": {
+     "row": "R25",
+     "current": "(146)",
+     "prior": "(2,985)"
+    }
+   },
+   "raw": "{\"current_column\": \"A\", \"prior_column\": \"B\", \"units\": \"millions\", \"share_units\": \"millions\", \"operating_cash_flow\": {\"row\": \"R14\", \"current\": \"2,868\", \"prior\": \"3,698\"}, \"capex\": {\"row\": \"R19\", \"current\": \"(684)\", \"prior\": \"(430)\"}, \"depreciation_amortization\": {\"row\": \"R4\", \"current\": \"747\", \"prior\": \"775\"}, \"stock_compensation\": {\"row\": \"R6\", \"current\": \"715\", \"prior\": \"709\"}, \"dividends_paid\": {\"row\": \"R26\", \"current\": \"(2,407)\", \"prior\": \"(2,300)\"}, \"buybacks\": {\"row\": \"R25\", \"current\": \"(146)\", \"prior\": \"(2,985)\"}}",
+   "seconds": 9.96,
+   "load_seconds": 0.0,
+   "tokens_in": 1402,
+   "tokens_out": 218,
+   "generation_seconds": 6.51
+  }
+ }
+}

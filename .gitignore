@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+node_modules/
+dist/
+.DS_Store
+.env
+data/raw/
+# private study notes
+docs/*.md
+# pictures of report pages, and reports you added yourself
+web/public/data/pdf/pages/
+web/public/data/pdf/added.json
+
+# private agent prompts
+docs/session-prompts/

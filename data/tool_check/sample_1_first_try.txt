@@ -1,0 +1,49 @@
+DIAMOND HILL INVESTMEN net_income WRONG number truth 48761506 x 1 got 49359999 NetIncomeLoss []
+GARMIN LTD buybacks missing: not confirmed truth 181011 x 1000 got None  [('Purchase of treasury shares related to e', -57194000.0), ('Purchase of treasury shares under share ', -181011000.0)]
+FLANIGANS ENTERPRISES  cost_of_revenue cautious: no line, says not confirmed truth N x 1000 got None  [('Cost of merchandise sold (one part)', 55139000.0), ('Cost of merchandise sold (one part)', 39527000.0)]
+DOUGLAS DYNAMICS, INC interest_expense number not on statement truth N x 1000 got 0 InterestExpenseDebt []
+DOUGLAS DYNAMICS, INC debt missing: not confirmed truth 147578 x 1000 got None  [('Short-term borrowings', 5000000.0), ('Current portion of long-term debt', 7416000.0), ('Long-term debt, less current portion', 135162000.0)]
+Alto Neuroscience, Inc income_tax number not on statement truth N x 1000 got 0 IncomeTaxExpenseBenefit []
+Nexalin Technology, In interest_expense number not on statement truth N x 1 got -8240 InterestExpense []
+LUXFER HOLDINGS PLC interest_expense number not on statement truth N x 1000000 got 3100000 InterestExpenseNonoperating []
+LITHIUM AMERICAS CORP. pretax_income number not on statement truth N x 1000 got -86262000 IncomeLossFromContinuingOperationsBeforeIncomeTaxe []
+LITHIUM AMERICAS CORP. income_tax number not on statement truth N x 1000 got 0 IncomeTaxExpenseBenefit []
+LITHIUM AMERICAS CORP. net_income WRONG number truth -122087 x 1000 got -86262000 NetIncomeLoss []
+LITHIUM AMERICAS CORP. debt missing: not confirmed truth 511004 x 1000 got None  [('Convertible debt and conversion feature ', 160017000.0), ('DOE Loan (Note 3)', 350987000.0)]
+California BanCorp \ C revenue cautious: no line, says not confirmed truth N x 1000 got None  [('Revenue (one part)', 3170000.0), ('Revenue (one part)', 1400000.0)]
+California BanCorp \ C short_term_investments cautious: no line, says not confirmed truth N x 1000 got None  [('Debt securities available for sale, at f', 234890000.0), ('Time deposits', 128246000.0)]
+VenHub Global, Inc. capex WRONG: says not reported, but it is truth 1270057 x 1 got None  []
+VenHub Global, Inc. debt WRONG number truth 8127879 x 1 got 7127879.0 ConvertibleDebtCurrent []
+CrossAmerica Partners  current_liabilities WRONG number truth 155217 x 1000 got 149510000 LiabilitiesCurrent []
+CrossAmerica Partners  equity missing: not confirmed truth -102328 x 1000 got None  [('Total (deficit) equity', -102328000.0)]
+1043121 ERROR Unreachable('The SEC did not answer. Check the internet connection and try again.')
+SiriusPoint Ltd net_income WRONG number truth 459.6 x 1000000 got 460000000 NetIncomeLoss []
+SiriusPoint Ltd dividends_paid WRONG number truth 16.0 x 1000000 got 0 PaymentsOfDividendsCommonStock []
+Legato Merger Corp. IV interest_expense cautious: no line, says not confirmed truth N x 1 got None  [('Interest income on cash accounts', 35503.0)]
+Legato Merger Corp. IV cash WRONG number truth 2120778 x 1 got 0 CashAndCashEquivalentsAtCarryingValue []
+Empire State Realty Tr net_income WRONG number truth 43400 x 1000 got 72980000 ProfitLoss []
+Empire State Realty Tr capex missing: not confirmed truth 198498 x 1000 got None  [('Acquisition of real estate property', -412031000.0)]
+Global-E Online Ltd. interest_expense cautious: no line, says not confirmed truth N x 1000 got None  [('Financial expenses (income), net', 1171000.0)]
+Global-E Online Ltd. short_term_investments WRONG number truth 376976/302829 x 1000 got 74147000 MarketableSecuritiesCurrent []
+Global-E Online Ltd. debt number not on statement truth N x 1000 got 1415000.0 OtherLongTermDebt []
+Masonglory Ltd eps_diluted WRONG number truth -0.56 x 1 got 0.56 EarningsPerShareDiluted []
+Pathfinder Bancorp, In revenue cautious: no line, says not confirmed truth N x 1000 got None  [('Insurance agency revenue', 0.0), ('Noninterest income (one part)', 1539000.0), ('Noninterest income (one part)', 386000.0), ('Noninterest income (one part)', 510000.0)]
+Pathfinder Bancorp, In debt WRONG number truth 88229 x 1000 got 44000000.0 ShortTermBorrowings []
+Pathfinder Bancorp, In eps_diluted missing: not confirmed truth -0.31 x 1000 got None  [('Earnings per common share - diluted (one', -0.31), ('Earnings per common share - diluted (one', -0.31)]
+Jackson Financial Inc. net_income WRONG number truth 27 x 1000000 got -17000000 NetIncomeLoss []
+Kyivstar Group Ltd. cost_of_revenue missing: not confirmed truth 123 x 1000000 got None  [('Cost of services, equipment and accessor', -100000000.0)]
+Kyivstar Group Ltd. debt WRONG: says not reported, but it is truth 516 x 1000000 got None  []
+WESTERN ALLIANCE BANCO revenue number not on statement truth N x 1000000 got 135800000 RevenueFromContractWithCustomerExcludingAssessedTa []
+WESTERN ALLIANCE BANCO capex missing: not confirmed truth 114.3 x 1000000 got None  [('Purchase of premises, equipment, and oth', -114300000.0)]
+WESTERN ALLIANCE BANCO dividends_paid missing: not confirmed truth 184.8 x 1000000 got None  [('Cash dividends paid on common and prefer', -184800000.0), ('Cash dividends paid to noncontrolling in', -21600000.0)]
+WESTERN ALLIANCE BANCO debt missing: not confirmed truth 6316 x 1000000 got None  [('Other borrowings', 5240000000.0), ('Qualifying debt', 1076000000.0)]
+
+312 right number
+113 right: says not reported
+20 not judged
+12 WRONG number
+10 missing: not confirmed
+8 number not on statement
+6 cautious: no line, says not confirmed
+2 WRONG: says not reported, but it is
+1 error company

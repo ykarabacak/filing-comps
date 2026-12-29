@@ -1,0 +1,265 @@
+{
+ "model": "gemma4:12b",
+ "ticker": "MGROS",
+ "fingerprint": "bf303aa60f47",
+ "answer_key": "697904246aee",
+ "read_at": "2026-12-28 19:59",
+ "statements": {
+  "income": {
+   "answer": {
+    "current_column": "A",
+    "prior_column": "B",
+    "units": "thousands",
+    "revenue": [
+     {
+      "row": "R1",
+      "current": "412.756.429",
+      "prior": "384.534.078"
+     }
+    ],
+    "cost_of_revenue": [
+     {
+      "row": "R2",
+      "current": "(312.409.547)",
+      "prior": "(295.747.383)"
+     }
+    ],
+    "gross_profit": [
+     {
+      "row": "R3",
+      "current": "100.346.882",
+      "prior": "88.786.695"
+     }
+    ],
+    "marketing_expenses": [
+     {
+      "row": "R5",
+      "current": "(81.519.659)",
+      "prior": "(74.143.827)"
+     }
+    ],
+    "admin_expenses": [
+     {
+      "row": "R4",
+      "current": "(7.577.297)",
+      "prior": "(7.027.096)"
+     }
+    ],
+    "rnd_expenses": [],
+    "operating_income": [
+     {
+      "row": "R8",
+      "current": "(8.252.604)",
+      "prior": "(12.402.981)"
+     }
+    ],
+    "finance_costs": [
+     {
+      "row": "R13",
+      "current": "(12.068.915)",
+      "prior": "(11.293.597)"
+     }
+    ],
+    "monetary_gain": [
+     {
+      "row": "R14",
+      "current": "21.102.605",
+      "prior": "24.663.798"
+     }
+    ],
+    "pretax_income": [
+     {
+      "row": "R15",
+      "current": "9.310.371",
+      "prior": "10.395.541"
+     }
+    ],
+    "income_tax": [
+     {
+      "row": "R16",
+      "current": "(2.516.838)",
+      "prior": "(1.836.830)"
+     },
+     {
+      "row": "R17",
+      "current": "(779.460)",
+      "prior": "(763.599)"
+     },
+     {
+      "row": "R18",
+      "current": "(1.737.378)",
+      "prior": "(1.073.231)"
+     }
+    ],
+    "net_income": [
+     {
+      "row": "R24",
+      "current": "6.467.130",
+      "prior": "8.298.216"
+     }
+    ],
+    "eps": [
+     {
+      "row": "R25",
+      "current": "38,81",
+      "prior": "47,27"
+     }
+    ]
+   },
+   "raw": "{\n  \"current_column\": \"A\",\n  \"prior_column\": \"B\",\n  \"units\": \"thousands\",\n  \"revenue\": [\n    {\n      \"row\": \"R1\",\n      \"current\": \"412.756.429\",\n      \"prior\": \"384.534.078\"\n    }\n  ],\n  \"cost_of_revenue\": [\n    {\n      \"row\": \"R2\",\n      \"current\": \"(312.409.547)\",\n      \"prior\": \"(295.747.383)\"\n    }\n  ],\n  \"gross_profit\": [\n    {\n      \"row\": \"R3\",\n      \"current\": \"100.346.882\",\n      \"prior\": \"88.786.695\"\n    }\n  ],\n  \"marketing_expenses\": [\n    {\n      \"row\": \"R5\",\n      \"current\": \"(81.519.659)\",\n      \"prior\": \"(74.143.827)\"\n    }\n  ],\n  \"admin_expenses\": [\n    {\n      \"row\": \"R4\",\n      \"current\": \"(7.577.297)\",\n      \"prior\": \"(7.027.096)\"\n    }\n  ],\n  \"rnd_expenses\": [],\n  \"operating_income\": [\n    {\n      \"row\": \"R8\",\n      \"current\": \"(8.252.604)\",\n      \"prior\": \"(12.402.981)\"\n    }\n  ],\n  \"finance_costs\": [\n    {\n      \"row\": \"R13\",\n      \"current\": \"(12.068.915)\",\n      \"prior\": \"(11.293.597)\"\n    }\n  ],\n  \"monetary_gain\": [\n    {\n      \"row\": \"R14\",\n      \"current\": \"21.102.605\",\n      \"prior\": \"24.663.798\"\n    }\n  ],\n  \"pretax_income\": [\n    {\n      \"row\": \"R15\",\n      \"current\": \"9.310.371\",\n      \"prior\": \"10.395.541\"\n    }\n  ],\n  \"income_tax\": [\n    {\n      \"row\": \"R16\",\n      \"current\": \"(2.516.838)\",\n      \"prior\": \"(1.836.830)\"\n    },\n    {\n      \"row\": \"R17\",\n      \"current\": \"(779.460)\",\n      \"prior\": \"(763.599)\"\n    },\n    {\n      \"row\": \"R18\",\n      \"current\": \"(1.737.378)\",\n      \"prior\": \"(1.073.231)\"\n    }\n  ],\n  \"net_income\": [\n    {\n      \"row\": \"R24\",\n      \"current\": \"6.467.130\",\n      \"prior\": \"8.298.216\"\n    }\n  ],\n  \"eps\": [\n    {\n      \"row\": \"R25\",\n      \"current\": \"38,81\",\n      \"prior\": \"47,27\"\n    }\n  ]\n}",
+   "seconds": 61.5,
+   "tokens_in": 1599,
+   "tokens_out": 845
+  },
+  "balance": {
+   "answer": {
+    "current_column": "A",
+    "prior_column": "B",
+    "units": "thousands",
+    "cash": [
+     {
+      "row": "R3",
+      "current": "27.783.954",
+      "prior": "29.482.562"
+     }
+    ],
+    "short_term_investments": [
+     {
+      "row": "R4",
+      "current": "126.509",
+      "prior": "28.173"
+     }
+    ],
+    "inventory": [
+     {
+      "row": "R10",
+      "current": "41.241.056",
+      "prior": "40.775.672"
+     }
+    ],
+    "current_assets": [
+     {
+      "row": "R14",
+      "current": "76.260.429",
+      "prior": "75.516.831"
+     }
+    ],
+    "total_assets": [
+     {
+      "row": "R26",
+      "current": "209.583.279",
+      "prior": "196.415.076"
+     }
+    ],
+    "short_term_debt": [
+     {
+      "row": "R29",
+      "current": "-",
+      "prior": "845.290"
+     },
+     {
+      "row": "R31",
+      "current": "6.122.845",
+      "prior": "5.468.220"
+     },
+     {
+      "row": "R33",
+      "current": "6.027.284",
+      "prior": "5.012.199"
+     }
+    ],
+    "current_liabilities": [
+     {
+      "row": "R44",
+      "current": "96.259.374",
+      "prior": "92.951.112"
+     }
+    ],
+    "long_term_debt": [
+     {
+      "row": "R46",
+      "current": "25.678.885",
+      "prior": "21.298.997"
+     },
+     {
+      "row": "R48",
+      "current": "25.001.441",
+      "prior": "21.018.647"
+     }
+    ],
+    "noncurrent_liabilities": [
+     {
+      "row": "R55",
+      "current": "33.411.199",
+      "prior": "27.962.583"
+     }
+    ],
+    "total_liabilities": [
+     {
+      "row": "R56",
+      "current": "129.670.573",
+      "prior": "120.913.695"
+     }
+    ],
+    "equity": [
+     {
+      "row": "R58",
+      "current": "79.034.025",
+      "prior": "75.013.264"
+     }
+    ]
+   },
+   "raw": "{\n  \"current_column\": \"A\",\n  \"prior_column\": \"B\",\n  \"units\": \"thousands\",\n  \"cash\": [\n    {\n      \"row\": \"R3\",\n      \"current\": \"27.783.954\",\n      \"prior\": \"29.482.562\"\n    }\n  ],\n  \"short_term_investments\": [\n    {\n      \"row\": \"R4\",\n      \"current\": \"126.509\",\n      \"prior\": \"28.173\"\n    }\n  ],\n  \"inventory\": [\n    {\n      \"row\": \"R10\",\n      \"current\": \"41.241.056\",\n      \"prior\": \"40.775.672\"\n    }\n  ],\n  \"current_assets\": [\n    {\n      \"row\": \"R14\",\n      \"current\": \"76.260.429\",\n      \"prior\": \"75.516.831\"\n    }\n  ],\n  \"total_assets\": [\n    {\n      \"row\": \"R26\",\n      \"current\": \"209.583.279\",\n      \"prior\": \"196.415.076\"\n    }\n  ],\n  \"short_term_debt\": [\n    {\n      \"row\": \"R29\",\n      \"current\": \"-\",\n      \"prior\": \"845.290\"\n    },\n    {\n      \"row\": \"R31\",\n      \"current\": \"6.122.845\",\n      \"prior\": \"5.468.220\"\n    },\n    {\n      \"row\": \"R33\",\n      \"current\": \"6.027.284\",\n      \"prior\": \"5.012.199\"\n    }\n  ],\n  \"current_liabilities\": [\n    {\n      \"row\": \"R44\",\n      \"current\": \"96.259.374\",\n      \"prior\": \"92.951.112\"\n    }\n  ],\n  \"long_term_debt\": [\n    {\n      \"row\": \"R46\",\n      \"current\": \"25.678.885\",\n      \"prior\": \"21.298.997\"\n    },\n    {\n      \"row\": \"R48\",\n      \"current\": \"25.001.441\",\n      \"prior\": \"21.018.647\"\n    }\n  ],\n  \"noncurrent_liabilities\": [\n    {\n      \"row\": \"R55\",\n      \"current\": \"33.411.199\",\n      \"prior\": \"27.962.583\"\n    }\n  ],\n  \"total_liabilities\": [\n    {\n      \"row\": \"R56\",\n      \"current\": \"129.670.573\",\n      \"prior\": \"120.913.695\"\n    }\n  ],\n  \"equity\": [\n    {\n      \"row\": \"R58\",\n      \"current\": \"79.034.025\",\n      \"prior\": \"75.013.264\"\n    }\n  ]\n}",
+   "seconds": 75.62,
+   "tokens_in": 3319,
+   "tokens_out": 835
+  },
+  "cashflow": {
+   "answer": {
+    "current_column": "A: 1 Ocak 31 Aralık 2025",
+    "prior_column": "B: 1 Ocak 31 Aralık 2024",
+    "units": "thousands",
+    "operating_cash_flow": [
+     {
+      "row": "R37",
+      "current": "28.655.001",
+      "prior": "35.816.310"
+     }
+    ],
+    "capex": [
+     {
+      "row": "R38",
+      "current": "(13.813.419)",
+      "prior": "(12.963.466)"
+     }
+    ],
+    "depreciation_amortization": [
+     {
+      "row": "R6",
+      "current": "16.070.079",
+      "prior": "13.059.757"
+     }
+    ],
+    "dividends_paid": [
+     {
+      "row": "R50",
+      "current": "(2.059.095)",
+      "prior": "(2.635.281)"
+     }
+    ],
+    "lease_payments": [
+     {
+      "row": "R51",
+      "current": "(8.140.985)",
+      "prior": "(5.992.306)"
+     }
+    ],
+    "buybacks": []
+   },
+   "raw": "{\n  \"current_column\": \"A: 1 Ocak 31 Aralık 2025\",\n  \"prior_column\": \"B: 1 Ocak 31 Aralık 2024\",\n  \"units\": \"thousands\",\n  \"operating_cash_flow\": [\n    {\n      \"row\": \"R37\",\n      \"current\": \"28.655.001\",\n      \"prior\": \"35.816.310\"\n    }\n  ],\n  \"capex\": [\n    {\n      \"row\": \"R38\",\n      \"current\": \"(13.813.419)\",\n      \"prior\": \"(12.963.466)\"\n    }\n  ],\n  \"depreciation_amortization\": [\n    {\n      \"row\": \"R6\",\n      \"current\": \"16.070.079\",\n      \"prior\": \"13.059.757\"\n    }\n  ],\n  \"dividends_paid\": [\n    {\n      \"row\": \"R50\",\n      \"current\": \"(2.059.095)\",\n      \"prior\": \"(2.635.281)\"\n    }\n  ],\n  \"lease_payments\": [\n    {\n      \"row\": \"R51\",\n      \"current\": \"(8.140.985)\",\n      \"prior\": \"(5.992.306)\"\n    }\n  ],\n  \"buybacks\": []\n}",
+   "seconds": 41.18,
+   "tokens_in": 2799,
+   "tokens_out": 369
+  }
+ }
+}

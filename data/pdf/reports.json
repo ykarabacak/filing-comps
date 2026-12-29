@@ -1,0 +1,79 @@
+[
+ {
+  "ticker": "BIMAS",
+  "name": "BİM",
+  "group": "Retail",
+  "split": "test",
+  "document": "audited financial report",
+  "units": "thousands",
+  "url": "https://www.bim.com.tr/DonemselFinansalSonuclar/2025/12%20Ayl%C4%B1k%20Sonu%C3%A7lar.pdf",
+  "kap": "https://kap.org.tr/tr/Bildirim/1570150",
+  "sha256": "775063dac773dc3d4e22a8e2a8506ae1dcdcfc82e40c5f961009131eb4105a25"
+ },
+ {
+  "ticker": "MGROS",
+  "name": "Migros",
+  "group": "Retail",
+  "split": "test",
+  "document": "annual report",
+  "units": "thousands",
+  "url": "https://storage.fintables.com/media/uploads/kap-attachments/Migros%20Entegre%20FR%202025.pdf",
+  "kap": "https://kap.org.tr/tr/Bildirim/1566129",
+  "sha256": "31ecab84060ebec33881f3e1852b11652c477027418b72cf525d63cf7bcd3a61"
+ },
+ {
+  "ticker": "FROTO",
+  "name": "Ford Otosan",
+  "group": "Cars",
+  "split": "test",
+  "document": "annual report",
+  "units": "thousands",
+  "url": "https://kap.org.tr/tr/api/file/download/4028328d9c4c12ca019c72686eb971f9",
+  "kap": "https://kap.org.tr/tr/Bildirim/1555145",
+  "sha256": "01728d863e5d2349152dcb09c64932b27de49764cfcfb561170f725b58c4ebdb"
+ },
+ {
+  "ticker": "TCELL",
+  "name": "Turkcell",
+  "group": "Telecom",
+  "split": "test",
+  "document": "annual report",
+  "units": "thousands",
+  "url": "https://kap.org.tr/tr/api/file/download/4028328d9cc9d32b019cde925eee315f",
+  "kap": "https://kap.org.tr/tr/Bildirim/1566628",
+  "sha256": "f19de63c0ce6c4adebc0bde2b8711ff551c6848d20fb2db21823afe24a19cf3e"
+ },
+ {
+  "ticker": "THYAO",
+  "name": "Turkish Airlines",
+  "group": "Airline",
+  "split": "test",
+  "document": "annual report",
+  "units": "millions",
+  "url": "https://kap.org.tr/tr/api/file/download/4028328d9c81f588019cba06fc9617fe",
+  "kap": "https://kap.org.tr/tr/Bildirim/1565996",
+  "sha256": "31c918f4b5a9cf915988c53252f1c684c5e0eb2464e8a9f0dd12829c55118bfb"
+ },
+ {
+  "ticker": "SOKM",
+  "name": "Şok",
+  "group": "Retail",
+  "split": "practice",
+  "document": "annual report",
+  "units": "ones",
+  "url": "https://kap.org.tr/tr/api/file/download/4028328d9cc9d32c019cd46f95465e46",
+  "kap": "https://kap.org.tr/tr/Bildirim/1569258",
+  "sha256": "bbe9d23c5c4603570f7e64796326245ca8f127018dc5e547c5ed35420127e01d"
+ },
+ {
+  "ticker": "TOASO",
+  "name": "Tofaş",
+  "group": "Cars",
+  "split": "practice",
+  "document": "annual report",
+  "units": "thousands",
+  "url": "https://kap.org.tr/tr/api/file/download/4028328c9c4c12c1019c6cb04a3b4453",
+  "kap": "https://kap.org.tr/tr/Bildirim/1555140",
+  "sha256": "d1fe2cfcb45853ee9c183a44c795d7ceb015f776abe71c79769d670a84ec7a24"
+ }
+]

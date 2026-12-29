@@ -1,0 +1,19 @@
+# Publishes the website to GitHub Pages (free for public repositories). Only runs when started by hand.
+name: Publish website
+on: workflow_dispatch
+permissions: { contents: read, pages: write, id-token: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.deploy.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      # The tool needs its own small program, so only the test of the PDF reader can be a public page.
+      - run: npm ci && npm run build && cp dist/proof.html dist/index.html
+        working-directory: web
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: web/dist }
+      - id: deploy
+        uses: actions/deploy-pages@v4

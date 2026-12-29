@@ -1,0 +1,179 @@
+{
+ "model": "ministral-3:8b",
+ "ticker": "INTU",
+ "fingerprint": "5866a226fbdd",
+ "statements": {
+  "income": {
+   "answer": {
+    "current_column": "B: Twelve Months Ended July 31, 2025",
+    "prior_column": "C: Twelve Months Ended July 31, 2024",
+    "units": "millions",
+    "share_units": "millions",
+    "revenue": {
+     "row": "R4",
+     "current": "$18,831",
+     "prior": "$16,285"
+    },
+    "cost_of_revenue": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "gross_profit": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "operating_income": {
+     "row": "R16",
+     "current": "$4,923",
+     "prior": "$3,630"
+    },
+    "interest_expense": {
+     "row": "R17",
+     "current": "(247)",
+     "prior": "(242)"
+    },
+    "pretax_income": {
+     "row": "R19",
+     "current": "$4,834",
+     "prior": "$3,550"
+    },
+    "income_tax": {
+     "row": "R20",
+     "current": "$965",
+     "prior": "$587"
+    },
+    "net_income": {
+     "row": "R21",
+     "current": "$3,869",
+     "prior": "$2,963"
+    },
+    "eps_diluted": {
+     "row": "R24",
+     "current": "$13.67",
+     "prior": "$10.43"
+    },
+    "shares_diluted": {
+     "row": "R25",
+     "current": "283",
+     "prior": "284"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"B: Twelve Months Ended July 31, 2025\",\n  \"prior_column\": \"C: Twelve Months Ended July 31, 2024\",\n  \"units\": \"millions\",\n  \"share_units\": \"millions\",\n\n  \"revenue\": {\n    \"row\": \"R4\",\n    \"current\": \"$18,831\",\n    \"prior\": \"$16,285\"\n  },\n\n  \"cost_of_revenue\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n\n  \"gross_profit\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n\n  \"operating_income\": {\n    \"row\": \"R16\",\n    \"current\": \"$4,923\",\n    \"prior\": \"$3,630\"\n  },\n\n  \"interest_expense\": {\n    \"row\": \"R17\",\n    \"current\": \"(247)\",\n    \"prior\": \"(242)\"\n  },\n\n  \"pretax_income\": {\n    \"row\": \"R19\",\n    \"current\": \"$4,834\",\n    \"prior\": \"$3,550\"\n  },\n\n  \"income_tax\": {\n    \"row\": \"R20\",\n    \"current\": \"$965\",\n    \"prior\": \"$587\"\n  },\n\n  \"net_income\": {\n    \"row\": \"R21\",\n    \"current\": \"$3,869\",\n    \"prior\": \"$2,963\"\n  },\n\n  \"eps_diluted\": {\n    \"row\": \"R24\",\n    \"current\": \"$13.67\",\n    \"prior\": \"$10.43\"\n  },\n\n  \"shares_diluted\": {\n    \"row\": \"R25\",\n    \"current\": \"283\",\n    \"prior\": \"284\"\n  }\n}",
+   "seconds": 22.9,
+   "load_seconds": 0.0,
+   "tokens_in": 1643,
+   "tokens_out": 448,
+   "generation_seconds": 19.64
+  },
+  "balance": {
+   "answer": {
+    "current_column": "A: July 31, 2026",
+    "prior_column": "B: July 31, 2025",
+    "units": "millions",
+    "share_units": "thousands",
+    "cash": {
+     "row": "R3",
+     "current": "$4,705",
+     "prior": "$2,884"
+    },
+    "inventory": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "current_assets": {
+     "row": "R12",
+     "current": "$15,311",
+     "prior": "$14,107"
+    },
+    "total_assets": {
+     "row": "R20",
+     "current": "$36,786",
+     "prior": "$36,958"
+    },
+    "short_term_borrowings": {
+     "row": "R23",
+     "current": "$1,249",
+     "prior": "$—"
+    },
+    "current_long_term_debt": {
+     "row": null,
+     "current": null,
+     "prior": null
+    },
+    "current_liabilities": {
+     "row": "R30",
+     "current": "$10,163",
+     "prior": "$10,370"
+    },
+    "long_term_debt": {
+     "row": "R31",
+     "current": "$6,420",
+     "prior": "$5,973"
+    },
+    "total_liabilities": {
+     "row": "R35",
+     "current": "$17,794",
+     "prior": "$17,248"
+    },
+    "equity": {
+     "row": "R44",
+     "current": "$18,992",
+     "prior": "$19,710"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: July 31, 2026\",\n  \"prior_column\": \"B: July 31, 2025\",\n  \"units\": \"millions\",\n\n  \"share_units\": \"thousands\",\n\n  \"cash\": {\n    \"row\": \"R3\",\n    \"current\": \"$4,705\",\n    \"prior\": \"$2,884\"\n  },\n\n  \"inventory\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n\n  \"current_assets\": {\n    \"row\": \"R12\",\n    \"current\": \"$15,311\",\n    \"prior\": \"$14,107\"\n  },\n\n  \"total_assets\": {\n    \"row\": \"R20\",\n    \"current\": \"$36,786\",\n    \"prior\": \"$36,958\"\n  },\n\n  \"short_term_borrowings\": {\n    \"row\": \"R23\",\n    \"current\": \"$1,249\",\n    \"prior\": \"$—\"\n  },\n\n  \"current_long_term_debt\": {\n    \"row\": null,\n    \"current\": null,\n    \"prior\": null\n  },\n\n  \"current_liabilities\": {\n    \"row\": \"R30\",\n    \"current\": \"$10,163\",\n    \"prior\": \"$10,370\"\n  },\n\n  \"long_term_debt\": {\n    \"row\": \"R31\",\n    \"current\": \"$6,420\",\n    \"prior\": \"$5,973\"\n  },\n\n  \"total_liabilities\": {\n    \"row\": \"R35\",\n    \"current\": \"$17,794\",\n    \"prior\": \"$17,248\"\n  },\n\n  \"equity\": {\n    \"row\": \"R44\",\n    \"current\": \"$18,992\",\n    \"prior\": \"$19,710\"\n  }\n}",
+   "seconds": 25.15,
+   "load_seconds": 0.0,
+   "tokens_in": 2058,
+   "tokens_out": 454,
+   "generation_seconds": 20.12
+  },
+  "cashflow": {
+   "answer": {
+    "current_column": "A: Twelve Months Ended July 31, 2026",
+    "prior_column": "B: Twelve Months Ended July 31, 2025",
+    "units": "millions",
+    "share_units": "millions",
+    "operating_cash_flow": {
+     "row": "R24",
+     "current": "$8,838",
+     "prior": "$6,207"
+    },
+    "capex": {
+     "row": "R29",
+     "current": "$(175)",
+     "prior": "$(84)"
+    },
+    "depreciation_amortization": {
+     "row": "R4",
+     "current": "$187",
+     "prior": "$172"
+    },
+    "stock_compensation": {
+     "row": "R7",
+     "current": "$2,056",
+     "prior": "$1,968"
+    },
+    "dividends_paid": {
+     "row": "R47",
+     "current": "$(1,347)",
+     "prior": "$(1,189)"
+    },
+    "buybacks": {
+     "row": "R46",
+     "current": "$(5,412)",
+     "prior": "$(2,772)"
+    }
+   },
+   "raw": "{\n  \"current_column\": \"A: Twelve Months Ended July 31, 2026\",\n  \"prior_column\": \"B: Twelve Months Ended July 31, 2025\",\n  \"units\": \"millions\",\n\n  \"share_units\": \"millions\",\n\n  \"operating_cash_flow\": {\n    \"row\": \"R24\",\n    \"current\": \"$8,838\",\n    \"prior\": \"$6,207\"\n  },\n\n  \"capex\": {\n    \"row\": \"R29\",\n    \"current\": \"$(175)\",\n    \"prior\": \"$(84)\"\n  },\n\n  \"depreciation_amortization\": {\n    \"row\": \"R4\",\n    \"current\": \"$187\",\n    \"prior\": \"$172\"\n  },\n\n  \"stock_compensation\": {\n    \"row\": \"R7\",\n    \"current\": \"$2,056\",\n    \"prior\": \"$1,968\"\n  },\n\n  \"dividends_paid\": {\n    \"row\": \"R47\",\n    \"current\": \"$(1,347)\",\n    \"prior\": \"$(1,189)\"\n  },\n\n  \"buybacks\": {\n    \"row\": \"R46\",\n    \"current\": \"$(5,412)\",\n    \"prior\": \"$(2,772)\"\n  }\n}",
+   "seconds": 22.81,
+   "load_seconds": 0.0,
+   "tokens_in": 2773,
+   "tokens_out": 316,
+   "generation_seconds": 14.34
+  }
+ }
+}

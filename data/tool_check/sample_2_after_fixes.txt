@@ -1,0 +1,48 @@
+Inhibitor Therapeutics, In debt                   too careful: there is no line. Expected N, got None
+Larimar Therapeutics, Inc. pretax_income          from the notes, not on the statement. Expected N, got -165673000
+Larimar Therapeutics, Inc. income_tax             from the notes, not on the statement. Expected N, got 0
+Larimar Therapeutics, Inc. eps_diluted            missing. Expected -2.27, got None
+Larimar Therapeutics, Inc. shares_diluted         missing. Expected 72947.927, got None
+Centuri Holdings, Inc.     interest_expense       too careful: there is no line. Expected 78428/N, got None
+Churchill Capital Corp IX/ interest_expense       too careful: there is no line. Expected N, got None
+NORTHERN DYNASTY MINERALS  debt                   missing. Expected 2647, got None
+NORTHERN DYNASTY MINERALS  eps_diluted            missing. Expected -0.19, got None
+Vicarious Surgical Inc.    interest_expense       too careful: there is no line. Expected N, got None
+Vicarious Surgical Inc.    pretax_income          from the notes, not on the statement. Expected N, got -50182000
+Palmer Square Capital BDC  dividends_paid         missing. Expected 55279319, got None
+Palmer Square Capital BDC  eps_diluted            missing. Expected -0.10, got None
+9F Inc.                    revenue                missing. Expected 289880, got None
+9F Inc.                    interest_expense       too careful: there is no line. Expected N, got None
+9F Inc.                    short_term_investments missing. Expected 2847627/3846/2851473, got None
+VIEMED HEALTHCARE, INC.    interest_expense       too careful: there is no line. Expected 1182/N, got None
+IP STRATEGY HOLDINGS, INC. dividend_per_share     from the notes, not on the statement. Expected N, got 0
+ENERGY CO OF MINAS GERAIS  dividends_paid         missing. Expected 3968, got None
+Infobird Co., Ltd          operating_income       a later change by the company. Expected -56411208, got -52832916
+Infobird Co., Ltd          pretax_income          a later change by the company. Expected -57203388, got -53625096
+Infobird Co., Ltd          net_income             a later change by the company. Expected -57185933, got -52072038.0
+Infobird Co., Ltd          equity                 a later change by the company. Expected 16029361, got 17672312
+Infobird Co., Ltd          eps_diluted            a later change by the company. Expected -7.13, got -6.5
+SOL Strategies Inc.        operating_income       missing. Expected -100806914, got None
+SOL Strategies Inc.        interest_expense       missing. Expected 3782038, got None
+SOL Strategies Inc.        cash                   missing. Expected 1406080, got None
+SOL Strategies Inc.        short_term_investments too careful: there is no line. Expected N, got None
+SOL Strategies Inc.        current_assets         too careful: there is no line. Expected 1936741/N, got None
+SOL Strategies Inc.        current_liabilities    too careful: there is no line. Expected 34668783/N, got None
+SOL Strategies Inc.        debt                   missing. Expected 53163871, got None
+SOL Strategies Inc.        total_assets           missing. Expected 116070875, got None
+SOL Strategies Inc.        total_liabilities      missing. Expected 60787726, got None
+SOL Strategies Inc.        equity                 missing. Expected 55283149, got None
+Orion Properties Inc.      interest_expense       too careful: there is no line. Expected 31525/N, got None
+Orion Properties Inc.      capex                  missing. Expected 51692, got None
+Winchester Bancorp, Inc./M buybacks               from the notes, not on the statement. Expected N, got 0
+Winchester Bancorp, Inc./M short_term_investments from the notes, not on the statement. Expected N, got 0
+NORTHPOINTE BANCSHARES INC short_term_investments too careful: there is no line. Expected N, got None
+NORTHPOINTE BANCSHARES INC debt                   missing. Expected 1536415, got None
+
+ 348 right number
+ 155 right: not reported
+  18 missing
+  11 too careful: there is no line
+   9 not judged
+   6 from the notes, not on the statement
+   5 a later change by the company
