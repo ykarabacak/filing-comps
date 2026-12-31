@@ -146,6 +146,6 @@ def match(text: str) -> dict:
     if len(exact) == 1:
         return {"status": "one", "how": "name", "options": [exact[0].as_dict()]}
     if not exact and len(listed) == 1:
-        return {"status": "one", "how": "name starts the same", "options": [listed[0].as_dict()]}
+        return {"status": "ask", "options": [listed[0].as_dict()]}
     options = exact or search(text, 8)
     return {"status": "ask" if options else "none", "options": [e.as_dict() for e in options[:8]]}

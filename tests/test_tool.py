@@ -399,6 +399,23 @@ def test_an_unclear_name_is_a_question(home, text, status):
     assert search.match(text)["status"] == status
 
 
+def test_an_inexact_ticker_asks_for_confirmation(home, monkeypatch):
+    home(
+        "index/tickers.json",
+        {
+            "data": [
+                [42, "Test Mills Inc", "TMIL", "NYSE"],
+                [47, "ACME United Corp", "ACU", "NYSE"],
+            ]
+        },
+    )
+    monkeypatch.setattr(search, "_index", None)
+    inexact = search.match("ACME")
+    exact = search.match("ACU")
+    assert inexact["status"] == "ask" and [o["ticker"] for o in inexact["options"]] == ["ACU"]
+    assert exact["status"] == "one" and exact["options"][0]["ticker"] == "ACU"
+
+
 def test_a_list_comes_back_filled_with_live_formulas(home):
     book = Workbook()
     for values in (["My list"], ["No", "Company", "My own sum"], [1, "Test Mills", "=A3*2"], [2, "Zebra", None]):
