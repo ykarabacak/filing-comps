@@ -529,6 +529,34 @@ def test_comparison_keeps_the_requested_period_and_reports_missing_company_data(
     assert body["sides"][1]["column"] is None and body["sides"][1]["error"]
 
 
+def test_comparison_marks_an_unreachable_company_without_hiding_the_other(web, monkeypatch):
+    original = server.company
+
+    def partly_unreachable(cik, refresh=False):
+        if cik == 7:
+            raise store.Unreachable("SEC unavailable")
+        return original(cik, refresh)
+
+    monkeypatch.setattr(server, "company", partly_unreachable)
+    answer = web.get("/api/compare", params={"ciks": "42,7"})
+
+    assert answer.status_code == 200
+    sides = answer.json()["sides"]
+    assert sides[0]["column"] is not None
+    assert sides[1]["column"] is None and sides[1]["error"] == "Could not be loaded."
+    assert sides[1]["error"] != "No structured financial data."
+
+
+def test_comparison_returns_503_when_every_company_is_unreachable(web, monkeypatch):
+    def unreachable(cik, refresh=False):
+        raise store.Unreachable(f"SEC unavailable for {cik}")
+
+    monkeypatch.setattr(server, "company", unreachable)
+    answer = web.get("/api/compare", params={"ciks": "7,8"})
+
+    assert answer.status_code == 503
+
+
 def test_excel_list_upload_requires_a_valid_file_and_returns_a_filled_workbook(web):
     bad = web.post("/api/list", content=b"not a workbook", headers={"x-name": "list.xlsx"})
     assert bad.status_code == 400

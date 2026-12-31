@@ -216,12 +216,16 @@ def compare(ciks: str, kind: str = "year", period: str = "") -> dict:
             c = company(cik)
         except store.NoData:
             return cik, None, {}
+        except store.Unreachable:
+            return cik, None, None
         named = {}
         for p in c.periods(kind):
             named.setdefault(_name(p), p)
         return cik, c, named
 
     loaded = _each(load, _ciks(ciks))
+    if loaded and all(named is None for _, _, named in loaded):
+        raise store.Unreachable("No companies could be loaded.")
     sets = [set(named) for _, _, named in loaded if named]
     names = sorted(set().union(*sets), key=_order, reverse=True)
     if period not in names:
@@ -230,6 +234,8 @@ def compare(ciks: str, kind: str = "year", period: str = "") -> dict:
 
     def side(item) -> dict:
         cik, c, named = item
+        if named is None:
+            return {"about": {"cik": cik}, "column": None, "error": "Could not be loaded."}
         if c is None:
             return {"about": {"cik": cik}, "column": None, "error": "No structured financial data."}
         if not named:
